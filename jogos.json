@@ -37,6 +37,12 @@
       "hanzi": "简单短语",
       "descricao": "Aprenda 4 palavras por dia, com uma frase simples, e revise as anteriores",
       "url": "https://adenilso.github.io/mandarim-simple-phrases/"
+    },
+    {
+       "titulo": "Chengyu",
+       "hanzi": "成语",
+       "descricao": "Estude 150 expressões idiomáticas chinesas, seus sentidos literais, significados e contextos de uso.",
+       "url": "https://adenilso.github.io/mandarim-chengyu/"
     }
   ]
 }
