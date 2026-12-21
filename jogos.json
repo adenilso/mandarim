@@ -1,0 +1,30 @@
+{
+  "titulo": "Jogos de mandarim",
+  "descricao": "Escolha uma atividade para praticar vocabulário, classificadores e pronúncia.",
+  "jogos": [
+    {
+      "titulo": "Antônimos",
+      "hanzi": "反义词",
+      "descricao": "Pratique pares de palavras com significados opostos, incluindo adjetivos e verbos.",
+      "url": "https://adenilso.github.io/mandarim-antonimo/"
+    },
+    {
+      "titulo": "Vocabulário por categorias",
+      "hanzi": "词汇",
+      "descricao": "Estude vocabulário do HSK 1 ao HSK 5, organizado em categorias semânticas.",
+      "url": "https://adenilso.github.io/mandarim-words/"
+    },
+    {
+      "titulo": "Classificadores",
+      "hanzi": "量词",
+      "descricao": "Associe substantivos a seus classificadores e pratique a substituição por 个.",
+      "url": "https://adenilso.github.io/mandarim-measure-words/"
+    },
+    {
+      "titulo": "Combinações de quatro tons",
+      "hanzi": "声调",
+      "descricao": "Treine as 256 combinações tonais de quatro sílabas, com expressões em mandarim.",
+      "url": "https://adenilso.github.io/mandarim-4-tones/"
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f3ed">
+  <title>Jogos de mandarim</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f5f3ed;
+      --surface: #fffefa;
+      --ink: #242b25;
+      --muted: #626a60;
+      --line: #dcded3;
+      --green: #2c6048;
+      --accent: #e5eee4;
+      --shadow: 0 8px 28px rgba(45, 55, 34, .06);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: var(--bg); min-height: 100vh; }
+    main { max-width: 1000px; margin: 0 auto; padding: 60px 28px 48px; }
+    .hero { display: flex; align-items: flex-start; gap: 20px; padding-bottom: 32px; border-bottom: 1px solid var(--line); }
+    .brand {
+      display: grid; place-items: center; flex-shrink: 0; width: 70px; height: 70px; border-radius: 18px;
+      background: var(--green); color: white; font-size: 27px; font-weight: 600; letter-spacing: -.06em;
+    }
+    h1 { margin: 1px 0 8px; font-size: clamp(30px, 4.5vw, 46px); line-height: 1.1; letter-spacing: -.04em; }
+    .subtitle { margin: 0; color: var(--muted); font-size: 16px; line-height: 1.6; max-width: 620px; }
+    .section-header { margin: 29px 0 17px; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .section-header h2 { margin: 0; font-size: 18px; font-weight: 650; letter-spacing: -.02em; }
+    #status { color: var(--muted); margin: 0; font-size: 13px; }
+    .games { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 17px; }
+    .game {
+      --card-accent: #e3eee3; --card-ink: #285d41;
+      display: flex; flex-direction: column; gap: 18px; min-width: 0; position: relative; min-height: 218px;
+      background: var(--surface); border: 1px solid var(--line); border-radius: 17px; padding: 24px;
+      color: inherit; text-decoration: none; box-shadow: var(--shadow);
+      transition: border-color .16s ease, transform .16s ease, box-shadow .16s ease;
+    }
+    .game:nth-child(4n+2) { --card-accent: #e3edf6; --card-ink: #315981; }
+    .game:nth-child(4n+3) { --card-accent: #f6e9d8; --card-ink: #865b24; }
+    .game:nth-child(4n+4) { --card-accent: #eee5f4; --card-ink: #67487d; }
+    .game:hover { border-color: var(--card-ink); transform: translateY(-3px); box-shadow: 0 12px 28px rgba(45, 55, 34, .12); }
+    .game:focus-visible, button:focus-visible { outline: 3px solid var(--green); outline-offset: 4px; }
+    .game:active { transform: translateY(0); }
+    .game-header { display: flex; gap: 15px; align-items: center; }
+    .hanzi {
+      display: flex; align-items: center; justify-content: center; flex-shrink: 0; min-width: 63px; height: 52px;
+      padding: 0 10px; border-radius: 12px; background: var(--card-accent); color: var(--card-ink);
+      font-family: "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+      font-size: 23px; line-height: 1.1; font-weight: 600;
+    }
+    .game h3 { margin: 0; font-size: 21px; line-height: 1.25; letter-spacing: -.025em; overflow-wrap: anywhere; }
+    .game p { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.6; overflow-wrap: anywhere; }
+    .game-action {
+      border-top: 1px solid var(--line); padding-top: 15px; margin-top: auto;
+      display: flex; align-items: center; justify-content: space-between;
+      color: var(--card-ink); font-size: 14px; font-weight: 650;
+    }
+    .arrow { font-size: 23px; line-height: 1; }
+    .message { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 20px; color: var(--muted); font-size: 15px; line-height: 1.55; }
+    .message p { margin: 0; }
+    .message button { border: 0; border-radius: 8px; background: var(--green); color: white; padding: 10px 14px; font: inherit; font-weight: 600; cursor: pointer; margin-top: 13px; }
+    .message[hidden], .games[hidden] { display: none; }
+    @media (max-width: 630px) {
+      main { padding: 27px 17px 32px; }
+      .hero { gap: 13px; padding-bottom: 24px; }
+      .brand { width: 51px; height: 51px; font-size: 22px; border-radius: 13px; }
+      h1 { font-size: 31px; }
+      .subtitle { font-size: 14px; }
+      .games { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+      .game { padding: 18px; min-height: 0; gap: 13px; }
+      .game h3 { font-size: 19px; }
+      .game-action { padding-top: 11px; }
+      .section-header { margin-top: 24px; }
+    }
+    @media (prefers-reduced-motion: reduce) { .game { transition: none; } .game:hover { transform: none; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <div class="brand hanzi-brand" lang="zh-Hans" aria-hidden="true">汉语</div>
+      <div>
+        <h1 id="titulo">Jogos de mandarim</h1>
+        <p class="subtitle" id="descricao">Escolha uma atividade para praticar mandarim.</p>
+      </div>
+    </header>
+
+    <section aria-labelledby="section-title">
+      <div class="section-header">
+        <h2 id="section-title">Escolha um jogo</h2>
+        <p id="status" role="status" aria-live="polite">Carregando…</p>
+      </div>
+      <div class="games" id="jogos" hidden></div>
+      <div class="message" id="mensagem" hidden>
+        <p id="texto-mensagem"></p>
+        <button id="recarregar" type="button" hidden>Tentar novamente</button>
+      </div>
+      <noscript><p class="message">Ative o JavaScript para carregar os links do catálogo.</p></noscript>
+    </section>
+  </main>
+
+  <script>
+    // Toda a configuração está em jogos.json, no mesmo diretório deste HTML.
+    // Cada jogo precisa de titulo e url. hanzi e descricao são opcionais.
+    const ARQUIVO_CONFIG = './jogos.json';
+    const titulo = document.getElementById('titulo');
+    const descricao = document.getElementById('descricao');
+    const jogos = document.getElementById('jogos');
+    const status = document.getElementById('status');
+    const mensagem = document.getElementById('mensagem');
+    const textoMensagem = document.getElementById('texto-mensagem');
+    const recarregar = document.getElementById('recarregar');
+
+    function texto(valor, padrao = '') {
+      return typeof valor === 'string' && valor.trim() ? valor.trim() : padrao;
+    }
+
+    // Permite endereços HTTPS/HTTP e caminhos relativos, sem URLs executáveis.
+    function endereco(url) {
+      if (typeof url !== 'string' || !url.trim()) return null;
+      try {
+        const destino = new URL(url.trim(), document.baseURI);
+        return ['http:', 'https:'].includes(destino.protocol) ? destino.href : null;
+      } catch {
+        return null;
+      }
+    }
+
+    function elemento(tag, classe, conteudo) {
+      const el = document.createElement(tag);
+      if (classe) el.className = classe;
+      if (conteudo !== undefined) el.textContent = conteudo;
+      return el;
+    }
+
+    function criarCartao(jogo) {
+      if (!jogo || typeof jogo !== 'object') return null;
+      const nome = texto(jogo.titulo);
+      const url = endereco(jogo.url);
+      if (!nome || !url) return null;
+
+      const link = elemento('a', 'game');
+      link.href = url;
+      const cabecalho = elemento('div', 'game-header');
+      const simbolo = texto(jogo.hanzi);
+      if (simbolo) {
+        const hanzi = elemento('span', 'hanzi', simbolo);
+        hanzi.lang = 'zh-Hans';
+        cabecalho.append(hanzi);
+      }
+      cabecalho.append(elemento('h3', '', nome));
+      link.append(cabecalho);
+
+      const detalhes = texto(jogo.descricao);
+      if (detalhes) link.append(elemento('p', '', detalhes));
+
+      const acao = elemento('div', 'game-action');
+      acao.append(elemento('span', '', 'Abrir jogo'));
+      const seta = elemento('span', 'arrow', '→');
+      seta.setAttribute('aria-hidden', 'true');
+      acao.append(seta);
+      link.append(acao);
+      return link;
+    }
+
+    function exibirMensagem(texto, podeTentar = false) {
+      textoMensagem.textContent = texto;
+      mensagem.hidden = false;
+      recarregar.hidden = !podeTentar;
+    }
+
+    async function carregarJogos() {
+      recarregar.disabled = true;
+      status.textContent = 'Carregando…';
+      jogos.hidden = true;
+      jogos.replaceChildren();
+      mensagem.hidden = true;
+      try {
+        // Revalidar o JSON ao recarregar a página permite publicar novos jogos.
+        const resposta = await fetch(ARQUIVO_CONFIG, { cache: 'no-cache' });
+        if (!resposta.ok) throw new Error('HTTP ' + resposta.status);
+        const config = await resposta.json();
+        if (!config || !Array.isArray(config.jogos)) throw new Error('Lista jogos ausente');
+        titulo.textContent = texto(config.titulo, 'Jogos de mandarim');
+        descricao.textContent = texto(config.descricao, 'Escolha uma atividade para praticar mandarim.');
+        document.title = titulo.textContent;
+
+        const cartoes = config.jogos.map(criarCartao).filter(Boolean);
+        jogos.append(...cartoes);
+        jogos.hidden = !cartoes.length;
+        status.textContent = cartoes.length === 1 ? '1 jogo disponível' : cartoes.length + ' jogos disponíveis';
+        const invalidos = config.jogos.length - cartoes.length;
+        if (invalidos) {
+          exibirMensagem('Há ' + invalidos + ' entrada(s) inválida(s) em jogos.json. Verifique o título e o endereço de cada jogo.', true);
+        } else if (!cartoes.length) {
+          exibirMensagem('Nenhum jogo cadastrado. Adicione uma entrada no arquivo jogos.json.');
+        }
+      } catch (erro) {
+        status.textContent = 'Configuração indisponível';
+        const dica = location.protocol === 'file:'
+          ? 'Abra a página por um servidor HTTP, por exemplo: python3 -m http.server 8000.'
+          : 'Verifique se jogos.json está no mesmo diretório e contém JSON válido.';
+        exibirMensagem('Não foi possível carregar os jogos. ' + dica, true);
+        console.error('Falha ao carregar a configuração:', erro);
+      } finally {
+        recarregar.disabled = false;
+      }
+    }
+
+    recarregar.addEventListener('click', carregarJogos);
+    carregarJogos();
+  </script>
+</body>
+</html>
