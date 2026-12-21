@@ -31,6 +31,12 @@
       "hanzi": "形近字",
       "descricao": "Aprenda a distinguir 383 caracteres visualmente semelhantes, organizados em 112 grupos, com exercícios de múltipla escolha.",
       "url": "https://adenilso.github.io/mandarim-similar-hanzis/"
+    },
+    {
+      "titulo": "Simple phrases",
+      "hanzi": "简单短语",
+      "descricao": "Aprenda 4 palavras por dia, com uma frase simples, e revise as anteriores",
+      "url": "https://adenilso.github.io/mandarim-simple-phrases/"
     }
   ]
 }
