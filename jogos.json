@@ -25,6 +25,12 @@
       "hanzi": "声调",
       "descricao": "Treine as 256 combinações tonais de quatro sílabas, com expressões em mandarim.",
       "url": "https://adenilso.github.io/mandarim-4-tones/"
+    },
+    {
+      "titulo": "Hanzi semelhantes",
+      "hanzi": "形近字",
+      "descricao": "Aprenda a distinguir 383 caracteres visualmente semelhantes, organizados em 112 grupos, com exercícios de múltipla escolha.",
+      "url": "https://adenilso.github.io/mandarim-similar-hanzis/"
     }
   ]
 }
