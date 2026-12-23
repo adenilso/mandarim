@@ -55,6 +55,12 @@
        "hanzi": "关联词",
        "descricao": "Pratique 100 conectores e estruturas gramaticais do mandarim, com frases de exemplo e exercícios de completar lacunas.",
        "url": "https://adenilso.github.io/mandarim-connectors/"
+    },
+    {
+       "titulo": "Coverbs",
+       "hanzi": "介词",
+       "descricao": "Pratique coverbs, seus diferentes sentidos e usos verbais, com frases de exemplo e exercícios de completar lacunas.",
+       "url": "https://adenilso.github.io/mandarim-coverbs/"
     }
   ]
 }
