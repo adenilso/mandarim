@@ -60,7 +60,13 @@
        "titulo": "Coverbs",
        "hanzi": "介词",
        "descricao": "Pratique coverbs, seus diferentes sentidos e usos verbais, com frases de exemplo e exercícios de completar lacunas.",
-       "url": "https://adenilso.github.io/mandarim-coverbs/"
+       "url": "https://adenilso.github.io/mandarim-coverb/"
+    },
+    {
+       "titulo": "Radicais",
+       "hanzi": "部首",
+       "descricao": "Estude os 201 radicais do chinês simplificado, suas variantes, significados e famílias de caracteres.",
+       "url": "https://adenilso.github.io/mandarim-radicals/"
     }
   ]
 }
