@@ -73,6 +73,12 @@
        "hanzi": "结果补语",
        "descricao": "Pratique complementos de resultado, combinações com verbos e frases com lacunas.",
        "url": "https://adenilso.github.io/mandarim-result-complement/"
+    },
+    {
+       "titulo": "Complementos direcionais",
+       "hanzi": "趋向补语",
+       "descricao": "Pratique complementos direcionais, sentidos figurados e formas potenciais.",
+       "url": "https://adenilso.github.io/mandarim-directional-complement/"
     }
   ]
 }
