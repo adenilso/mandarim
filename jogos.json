@@ -79,6 +79,12 @@
        "hanzi": "趋向补语",
        "descricao": "Pratique complementos direcionais, sentidos figurados e formas potenciais.",
        "url": "https://adenilso.github.io/mandarim-directional-complement/"
+    },
+    {
+       "titulo": "Nuances e sinônimos",
+       "hanzi": "近义词辨析",
+       "descricao": "Distinga palavras de significados semelhantes, considerando suas nuances e contextos de uso.",
+       "url": "https://adenilso.github.io/mandarim-nuances/"
     }
   ]
 }
