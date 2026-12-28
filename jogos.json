@@ -91,6 +91,12 @@
        "hanzi": "然",
        "descricao": "Pratique palavras e expressões com 然, suas nuances, contextos de uso e frases com lacunas.",
        "url": "https://adenilso.github.io/mandarim-ran/"
+    },
+    {
+      "titulo": "Palavras que diferem nos tons",
+      "hanzi": "声调辨析",
+      "descricao": "Distinga palavras com as mesmas sílabas e tons diferentes, com exercícios auditivos, filtros HSK e comparação das pronúncias.",
+      "url": "https://adenilso.github.io/mandarim-tone-pairs/"
     }
   ]
 }
