@@ -97,6 +97,12 @@
       "hanzi": "声调辨析",
       "descricao": "Distinga palavras com as mesmas sílabas e tons diferentes, com exercícios auditivos, filtros HSK e comparação das pronúncias.",
       "url": "https://adenilso.github.io/mandarim-tone-pairs/"
+    },
+    {
+      "titulo": "Frequência do vocabulário",
+      "hanzi": "词频",
+      "descricao": "Estude palavras por frequência de uso em diferentes contextos: cotidiano, falado, jornalístico, acadêmico e literário, com filtros HSK e faixas de 100 palavras.",
+      "url": "https://adenilso.github.io/mandarim-frequency/"
     }
   ]
 }
