@@ -109,6 +109,12 @@
       "hanzi": "词频",
       "descricao": "Estude palavras por frequência de uso em diferentes contextos: cotidiano, falado, jornalístico, acadêmico e literário, com filtros HSK e faixas de 100 palavras.",
       "url": "https://adenilso.github.io/mandarim-frequency/"
+    },
+    {
+      "titulo": "Treino de tons — HSK 1 a 4",
+      "hanzi": "汉语声调",
+      "descricao": "Pratique os tons de 1.200 palavras do HSK 1–4, em palavras isoladas e frases, com identificação auditiva, sandhi, revisão adaptativa e sumários de desempenho.",
+      "url": "https://adenilso.github.io/mandarim-hsk-tones/"
     }
   ]
 }
