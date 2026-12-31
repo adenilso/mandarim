@@ -3,6 +3,12 @@
   "descricao": "Escolha uma atividade para praticar vocabulário, classificadores e pronúncia.",
   "jogos": [
     {
+      "titulo": "HSK 5 — Plano de aprendizado",
+      "hanzi": "五级词汇",
+      "descricao": "Aprenda as 1.300 palavras exclusivas do HSK 9 em nove meses, com repetição espaçada, sessões diárias de 30 minutos, frases contextualizadas, exercícios de compreensão auditiva e acompanhamento do progresso.",
+      "url": "https://adenilso.github.io/mandarim-hsk5/"
+    },
+    {
       "titulo": "Antônimos",
       "hanzi": "反义词",
       "descricao": "Pratique pares de palavras com significados opostos, incluindo adjetivos e verbos.",
@@ -41,7 +47,7 @@
     {
        "titulo": "Chengyu",
        "hanzi": "成语",
-       "descricao": "Estude 150 expressões idiomáticas chinesas, seus sentidos literais, significados e contextos de uso.",
+       "descricao": "Estude expressões idiomáticas chinesas, seus sentidos literais, significados e contextos de uso.",
        "url": "https://adenilso.github.io/mandarim-chengyu/"
     },
     {
@@ -103,12 +109,6 @@
       "hanzi": "词频",
       "descricao": "Estude palavras por frequência de uso em diferentes contextos: cotidiano, falado, jornalístico, acadêmico e literário, com filtros HSK e faixas de 100 palavras.",
       "url": "https://adenilso.github.io/mandarim-frequency/"
-    },
-    {
-      "titulo": "HSK 5 — Plano de aprendizado",
-      "hanzi": "五级词汇",
-      "descricao": "Aprenda as 1.300 palavras exclusivas do HSK 9 em nove meses, com repetição espaçada, sessões diárias de 30 minutos, frases contextualizadas, exercícios de compreensão auditiva e acompanhamento do progresso.",
-      "url": "https://adenilso.github.io/mandarim-hsk5/"
     }
   ]
 }
