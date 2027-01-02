@@ -115,6 +115,12 @@
       "hanzi": "汉语声调",
       "descricao": "Pratique os tons de 1.200 palavras do HSK 1–4, em palavras isoladas e frases, com identificação auditiva, sandhi, revisão adaptativa e sumários de desempenho.",
       "url": "https://adenilso.github.io/mandarim-hsk-tones/"
+    },
+    {
+      "titulo": "Geografia em mandarim",
+      "hanzi": "地理词汇",
+      "descricao": "Estude nomes de países, cidades, estados, províncias, lugares geográficos e conceitos de geografia em chinês, com filtros por categoria e quatro níveis de prioridade.",
+      "url": "https://adenilso.github.io/mandarim-geografia/"
     }
   ]
 }
